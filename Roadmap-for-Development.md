@@ -1,0 +1,23 @@
+# To-Do list of various possible enhancements:
+
+## JWST
+- Update SI WFE code to interpolate between field points, to yield PSFs at any location on the detector
+- Add model functionality for pupil shear and focal plane distortions
+- Integrate models for time-dependent OPDs based on work by Van Gorkom. See on STScI central store in tel/share/Thermal_Drift/Ball.
+- Very large scale PSFs (5+ arcmin), as requested by NIRCam team. Will probably need special handling. 
+
+    * OTE OPD models at very high resolution? 
+
+- Update alignments based on ISIM CV3 optical metrology results for pupil shear, rotation etc. 
+
+    * including in particular for MIRI coronagraphy which is particularly sensitive
+
+- Add standalone post processor function(s) to add detector effects such as IPC and for MIRI the intra-chip scattering (interface with model by Andras Gaspar)
+ - Better integrate LOM for aberrated PSFs throughout OTE commissioning. 
+ - Docs improvements
+
+## WFIRST
+
+- Add blue filter
+- Update to Cycle 6 optical models
+- Docs improvements
