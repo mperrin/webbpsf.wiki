@@ -18,6 +18,6 @@
 
 ## WFIRST
 
-- Add blue filter _work in progress by @robelgeda_
-- Update to Cycle 7 optical models _work in progress by @robelgeda_
+- Add blue filter (actually literally red, but is bluest filter on WFI). _work in progress by @robelgeda_
+- Update to Cycle 7 optical models. _work in progress by @robelgeda_
 - Docs improvements
