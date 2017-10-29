@@ -1,5 +1,11 @@
 # To-Do list of various possible enhancements:
 
+## General
+- continue improving user documentation
+- increase test suite coverage
+- improve integration with other STScI data analysis tools
+- enhancements in Poppy library, eg antialiased apertures
+
 ## JWST
 - Update SI WFE code to interpolate between field points, to yield PSFs at any location on the detector
 - Add model functionality for pupil shear and focal plane distortions
@@ -15,6 +21,8 @@
 - Add standalone post processor function(s) to add detector effects such as IPC and for MIRI the intra-chip scattering (interface with model by Andras Gaspar)
  - Better integrate LOM for aberrated PSFs throughout OTE commissioning. _Work in progress by @mperrin_
  - Docs improvements, including JDox. 
+ - Improved handling of detector pixel MTF explicitly, like TinyTin
+ - Assess possible need for Fresnel propagation model for tertiary mirror 
 
 ## WFIRST
 
